@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS fsd2;
+USE fsd2;
+
+CREATE TABLE IF NOT EXISTS registered_students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    roll_no VARCHAR(20) NOT NULL UNIQUE,
+    name VARCHAR(100) NOT NULL,
+    gender VARCHAR(10) NOT NULL,
+    course VARCHAR(50) NOT NULL,
+    semester INT NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    city VARCHAR(50) NOT NULL
+);
